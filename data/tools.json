@@ -259,6 +259,46 @@
         "latestReleaseDate": "2026-04-07",
         "checkedAt": "2026-12-15"
       }
+    } ,
+        {
+      "n": 7,
+      "name": "JenVid",
+      "tagline": "Hosted MCP, studio and REST API on one prepaid balance — generation only, no timeline editing",
+      "homepage": "https://jenvid.com",
+      "docs": "https://jenvid.com/docs/mcp",
+      "pricing": "https://jenvid.com/pricing",
+      "claudeConnection": "First-party hosted MCP (Streamable HTTP, API key header)",
+      "restApi": true,
+      "modelSupport": "Seedance 2.5/2, HappyWan, Wan 3, Kling and Grok v1.5 video models, plus image models",
+      "freeTier": "no",
+      "repo": null,
+      "note": "No free tier: generation spends prepaid credits. The MCP server needs an API key sent as a header; OAuth-only clients are not supported.",
+      "quickstart": [
+        {
+          "label": "Add the hosted MCP server to Claude Code (set JENVID_API_KEY first):",
+          "lang": "bash",
+          "code": "claude mcp add --transport http jenvid https://jenvid.com/mcp --header \"Authorization: Bearer $JENVID_API_KEY\""
+        },
+        {
+          "label": "In Claude Desktop or claude.ai, add the same URL as a custom connector and send your API key in an Authorization header:",
+          "lang": "text",
+          "code": "https://jenvid.com/mcp"
+        }
+      ],
+      "capabilities": {
+        "firstPartyMcp": true,
+        "restApi": true,
+        "timelineEditing": false,
+        "multiShotAssembly": false,
+        "costVisibility": true
+      },
+      "live": {
+        "stars": null,
+        "lastPush": null,
+        "latestRelease": null,
+        "latestReleaseDate": null,
+        "checkedAt": "2026-12-16"
+      }
     }
   ]
 }
